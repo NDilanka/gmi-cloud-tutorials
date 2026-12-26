@@ -10,6 +10,7 @@ Small, runnable examples from the December tutorial series. Each folder has its 
 - [02 Creator Portfolio](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/02-creator-portfolio): builds and checks a one-file portfolio page from five project lines.
 - [03 Thumbnail Revision Check](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/03-thumbnail-revision): finds what changed between two thumbnails, and scores flags for three kinds of problem.
 - [04 Doodle Pixel Loop](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/04-doodle-pixel-loop): turns one drawn doodle into a two-frame pixel loop, then corrects the legs locally from a checked reply.
+- [05 Whiteboard Sketch to Mermaid](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/05-whiteboard-mermaid): checks Mermaid flowchart text against a narrow syntax rule, then scores it against an answer key.
 
 More examples are added here as each one is tested.
 

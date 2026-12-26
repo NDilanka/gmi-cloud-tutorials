@@ -1,0 +1,13 @@
+flowchart TD
+  N1["Drop-off"]
+  N2["Check the cord"]
+  N3["Cord frayed?"]
+  N4["Replace cord"]
+  N5["Test heating"]
+  N6["Ready for pickup"]
+  N1 --> N2
+  N2 --> N3
+  N3 -- "yes" --> N4
+  N3 -- "no" --> N5
+  N4 --> N5
+  N5 --> N6

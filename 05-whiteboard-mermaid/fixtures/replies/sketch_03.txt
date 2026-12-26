@@ -1,0 +1,13 @@
+flowchart TD
+  N1["Sign up"]
+  N2["Send code"]
+  N3["Code correct?"]
+  N4["Resend code"]
+  N5["Choose plan"]
+  N6["Dashboard"]
+  N1 --> N2
+  N2 --> N3
+  N3 -- "yes" --> N5
+  N3 -- "no" --> N4
+  N2 -- "try again" --> N4
+  N5 --> N6

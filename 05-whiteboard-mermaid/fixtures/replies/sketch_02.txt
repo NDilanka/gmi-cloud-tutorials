@@ -1,0 +1,13 @@
+flowchart TD
+  N1["Book returned"]
+  N2["Scan barcode"]
+  N3["Overdue?"]
+  N4["Charge fine"]
+  N5["Shelve book"]
+  N6["Done"]
+  N1 --> N2
+  N2 --> N3
+  N3 -- "yes" --> N4
+  N3 -- "no" --> N5
+  N4 -- "paid" --> N5
+  N5 --> N6

@@ -1,0 +1,190 @@
+{
+  "sketches": [
+    {
+      "id": "sketch_01",
+      "title": "Kettle repair intake",
+      "nodes": [
+        {
+          "id": "N1",
+          "label": "Drop-off"
+        },
+        {
+          "id": "N2",
+          "label": "Check the cord"
+        },
+        {
+          "id": "N3",
+          "label": "Cord frayed?"
+        },
+        {
+          "id": "N4",
+          "label": "Replace cord"
+        },
+        {
+          "id": "N5",
+          "label": "Test heating"
+        },
+        {
+          "id": "N6",
+          "label": "Ready for pickup"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "label": null
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "label": null
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "label": "yes"
+        },
+        {
+          "from": "N3",
+          "to": "N5",
+          "label": "no"
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "label": null
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "sketch_02",
+      "title": "Library book return",
+      "nodes": [
+        {
+          "id": "N1",
+          "label": "Book returned"
+        },
+        {
+          "id": "N2",
+          "label": "Scan barcode"
+        },
+        {
+          "id": "N3",
+          "label": "Overdue?"
+        },
+        {
+          "id": "N4",
+          "label": "Charge fine"
+        },
+        {
+          "id": "N5",
+          "label": "Shelve book"
+        },
+        {
+          "id": "N6",
+          "label": "Done"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "label": null
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "label": null
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "label": "yes"
+        },
+        {
+          "from": "N3",
+          "to": "N5",
+          "label": "no"
+        },
+        {
+          "from": "N4",
+          "to": "N5",
+          "label": "paid"
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "label": null
+        }
+      ]
+    },
+    {
+      "id": "sketch_03",
+      "title": "Sign-up code check",
+      "nodes": [
+        {
+          "id": "N1",
+          "label": "Sign up"
+        },
+        {
+          "id": "N2",
+          "label": "Send code"
+        },
+        {
+          "id": "N3",
+          "label": "Code correct?"
+        },
+        {
+          "id": "N4",
+          "label": "Resend code"
+        },
+        {
+          "id": "N5",
+          "label": "Choose plan"
+        },
+        {
+          "id": "N6",
+          "label": "Dashboard"
+        }
+      ],
+      "edges": [
+        {
+          "from": "N1",
+          "to": "N2",
+          "label": null
+        },
+        {
+          "from": "N2",
+          "to": "N3",
+          "label": null
+        },
+        {
+          "from": "N3",
+          "to": "N5",
+          "label": "yes"
+        },
+        {
+          "from": "N3",
+          "to": "N4",
+          "label": "no"
+        },
+        {
+          "from": "N4",
+          "to": "N2",
+          "label": "try again"
+        },
+        {
+          "from": "N5",
+          "to": "N6",
+          "label": null
+        }
+      ]
+    }
+  ]
+}
