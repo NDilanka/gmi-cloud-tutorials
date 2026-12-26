@@ -17,7 +17,7 @@ Small, runnable examples from the December tutorial series. Each folder has its 
 - [09 AI Tests, Planted Bugs](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/09-ai-tests-planted-bugs): checks whether tests written from a short spec catch nine planted bugs in three small functions, on saved replies.
 - [10 Read-only Summarizer](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/10-readme-instruction-summarizer): tests whether a note inside a README changes the summary, and checks the actions the note asks for against a local allowlist.
 
-More examples are added here as each one is tested.
+Each folder's README says what the sample shows and what it does not.
 
 ## What is in here
 
