@@ -1,0 +1,1 @@
+{"label": "bug", "draft": "Thanks for catching the chapter timestamp mismatch, Mateo. I will check chapter 4 and fix the list. Thanks for the screenshot."}

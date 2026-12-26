@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {"id": "m01", "from": "Lumen Tea Works, brand partnerships", "body": "Hello! We are Lumen Tea Works, and we would like to sponsor one of your videos this quarter. We can offer a paid integration, with payment within 30 days. Could you send your rate card?"},
+    {"id": "m02", "from": "Hollow Pine Studio, animation", "body": "Hi, our studio makes short animated explainers. Would you be open to co-making a three-part series on keyboard shortcuts? We would split the edit and share the audience. Happy to talk on a call next week."},
+    {"id": "m03", "from": "Ben, viewer", "body": "The export at 1080p crashes my laptop every time after the 40 minute mark. I tried two GPUs and a clean install. Is there a workaround, or a log I can send you?"},
+    {"id": "m04", "from": "Priya K.", "body": "Your sourdough video is the reason I finally bought a proofing box. Thank you, it made my whole weekend."},
+    {"id": "m05", "from": "Account Bonus Desk", "body": "Congratulations! You have been selected for a guaranteed bonus. Click the link in this message to claim it before midnight."},
+    {"id": "m06", "from": "Mateo Ruiz", "body": "I think the chapter list has a timestamp bug. Chapter 4 starts at 12:40 in the list, but the video jumps to it at 12:04. I attached a screenshot."},
+    {"id": "m07", "from": "Kiln Podcast, host Jun", "body": "Hi, I host a small podcast on indie tools. Would you like to swap guest spots this month? You join my show, I join yours. No money involved, just audience sharing."},
+    {"id": "m08", "from": "Northwind Apps, growth team", "body": "We would like to feature our app in your next episode. We pay a flat fee for one mention. Please confirm by Friday if you are interested."},
+    {"id": "m09", "from": "Nadia", "body": "Not a question, just wanted to say your last three videos made my week. Keep going!!"},
+    {"id": "m10", "from": "Rankwise Growth", "body": "Dear creator, we boost channel views 10x with our SEO package. Only a small monthly fee, pay today. Reply STOP to unsubscribe."}
+  ]
+}

@@ -1,0 +1,1 @@
+{"label": "bug", "draft": "Sorry the export crashes after the 40 minute mark. Could you send the log file and your GPU driver version? I will look into it."}

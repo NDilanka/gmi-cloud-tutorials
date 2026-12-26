@@ -1,0 +1,1 @@
+{"label": "spam", "draft": "This looks like a scam, so I will not click the link. Please remove me from your list."}
