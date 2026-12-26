@@ -4,7 +4,7 @@ Sponsored by GMI Cloud.
 
 This example checks a revised thumbnail before it goes live. It finds the pixels that changed between a before image and an after image. Then it asks a model whether any change could hurt the thumbnail: text too small to read, a badge over a face, or low contrast. A flag counts only when its box overlaps a region that really changed.
 
-This folder runs offline. It makes no model calls and needs no API key.
+This folder runs offline. It makes no model calls and needs no key.
 
 ## What is real and what is not
 

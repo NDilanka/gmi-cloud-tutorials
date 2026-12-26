@@ -1,0 +1,18 @@
+{
+  "palette": [
+    {"name": "paper", "hex": "#FFFFFF"},
+    {"name": "ink", "hex": "#141414"}
+  ],
+  "parts": [
+    {"name": "can_body", "bbox": [148, 198, 332, 342], "colour": 1},
+    {"name": "handle", "bbox": [150, 150, 252, 252], "colour": 1},
+    {"name": "spout", "bbox": [326, 188, 416, 266], "colour": 1},
+    {"name": "sprout", "bbox": [220, 94, 304, 204], "colour": 1},
+    {"name": "leg_back", "bbox": [168, 336, 200, 448], "colour": 1},
+    {"name": "leg_front", "bbox": [282, 336, 348, 438], "colour": 1}
+  ],
+  "moves": [
+    {"part": "leg_back", "dx": 0, "dy": -2},
+    {"part": "leg_front", "dx": 0, "dy": 2}
+  ]
+}

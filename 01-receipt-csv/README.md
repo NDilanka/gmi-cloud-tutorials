@@ -4,7 +4,7 @@ Sponsored by GMI Cloud.
 
 This example turns receipt photos into CSV rows. A model reads each receipt and returns one JSON object. The code writes a row only when the reply passes its checks. A reply that fails is logged with a reason and never reaches the CSV.
 
-This folder runs offline. It reads saved replies, so it needs no API key and makes no network calls.
+This folder runs offline. It reads saved replies, so it needs no key and makes no network calls.
 
 ## What is real and what is not
 

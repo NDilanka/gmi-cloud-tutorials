@@ -4,7 +4,7 @@ Sponsored by GMI Cloud.
 
 This example builds a one-file creator portfolio page from five project lines, then checks the page. The request asks a model to write the HTML. A page counts only when it passes static checks and browser checks. This folder runs those checks offline on a reference page that code writes, so you can see every check without a model.
 
-This folder runs offline. It makes no model calls and needs no API key.
+This folder runs offline. It makes no model calls and needs no key.
 
 ## What is real and what is not
 
