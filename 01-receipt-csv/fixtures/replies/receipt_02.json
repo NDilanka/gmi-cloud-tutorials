@@ -1,0 +1,21 @@
+{
+  "vendor": "Blue Harbor Stationers",
+  "date": "2026-11-21",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Notebook A5 x2",
+      "amount": 12.5
+    },
+    {
+      "description": "Gel pen 4-pack",
+      "amount": 7.8
+    },
+    {
+      "description": "Sticky notes",
+      "amount": 3.15
+    }
+  ],
+  "tax": 1.41,
+  "total": 24.86
+}

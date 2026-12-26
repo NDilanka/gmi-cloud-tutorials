@@ -1,0 +1,30 @@
+[
+  {"id": "set_01", "theme": "Designer", "projects": [
+    {"name": "Brightwater Bakery Logo", "year": 2024, "result": "A logo with four colour versions for print and web.", "tag": "print"},
+    {"name": "Foxglove Tea Labels", "year": 2024, "result": "A label set for six tea blends, printed in two runs.", "tag": "print"},
+    {"name": "Pebble Run Booking Site", "year": 2025, "result": "A booking page that cut the form to three steps.", "tag": "web"},
+    {"name": "Kite Hill Recipe Clip", "year": 2025, "result": "A 60-second cooking clip edited in one afternoon.", "tag": "video"},
+    {"name": "Marigold Show Cover", "year": 2023, "result": "Cover art and a short intro sound for a weekly show.", "tag": "audio"}
+  ]},
+  {"id": "set_02", "theme": "Developer", "projects": [
+    {"name": "Lighthouse Notes", "year": 2024, "result": "A command-line note tool with search and tags.", "tag": "tool"},
+    {"name": "Quill Invoice Sheet", "year": 2024, "result": "A spreadsheet template for freelance invoices.", "tag": "data"},
+    {"name": "Harbor Status Page", "year": 2025, "result": "A status page that reads a JSON feed every minute.", "tag": "web"},
+    {"name": "Ember Chess Timer", "year": 2025, "result": "A chess clock app with three time presets.", "tag": "tool"},
+    {"name": "Sable Survey Cleaner", "year": 2023, "result": "A script that removes duplicate rows from survey files.", "tag": "data"}
+  ]},
+  {"id": "set_03", "theme": "Musician", "projects": [
+    {"name": "Night Train EP", "year": 2024, "result": "Five tracks recorded at home and mixed in one weekend.", "tag": "audio"},
+    {"name": "Paper Crane Gig Poster", "year": 2024, "result": "A gig poster printed in three colours.", "tag": "print"},
+    {"name": "Glasshouse Video", "year": 2025, "result": "A single-take music video shot on a phone.", "tag": "video"},
+    {"name": "Tallow Candle Sessions", "year": 2023, "result": "Live sessions recorded in a studio with one microphone.", "tag": "audio"},
+    {"name": "Dune Harmony Press Page", "year": 2025, "result": "A press page with a booking form and photo gallery.", "tag": "web"}
+  ]},
+  {"id": "set_04", "theme": "Writer", "projects": [
+    {"name": "Salt Road Newsletter", "year": 2025, "result": "A weekly letter about small-town history.", "tag": "writing"},
+    {"name": "Field Notes Zine", "year": 2024, "result": "A 24-page zine of short essays, hand-stapled.", "tag": "print"},
+    {"name": "Quarry Book Trailer", "year": 2025, "result": "A 30-second trailer with captions and no voice.", "tag": "video"},
+    {"name": "Willow Short Stories", "year": 2023, "result": "Eight short stories released as a free ebook.", "tag": "writing"},
+    {"name": "Anchor Reading Club", "year": 2024, "result": "A monthly book club run from a shared sheet.", "tag": "web"}
+  ]}
+]

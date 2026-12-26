@@ -1,0 +1,21 @@
+{
+  "vendor": "Northfield Hardware",
+  "date": "2026-12-09",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Wood screws 1 lb",
+      "amount": 8.99
+    },
+    {
+      "description": "Drill bit set",
+      "amount": 15.49
+    },
+    {
+      "description": "Painter's tape x2",
+      "amount": 8.5
+    }
+  ],
+  "tax": 2.72,
+  "total": 35.7
+}

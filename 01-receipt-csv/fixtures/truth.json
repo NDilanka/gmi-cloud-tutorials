@@ -1,0 +1,83 @@
+{
+  "note": "Synthetic receipts. Vendors, dates, items and amounts are invented. This file is the answer key.",
+  "receipts": [
+    {
+      "file": "receipt_01.png",
+      "vendor": "Kestrel Coffee Co.",
+      "date": "2026-11-18",
+      "currency": "USD",
+      "items": [
+        {"description": "Latte", "amount": "4.75"},
+        {"description": "Blueberry scone", "amount": "3.50"},
+        {"description": "Oat milk upcharge", "amount": "0.75"}
+      ],
+      "tax": "0.72",
+      "total": "9.72"
+    },
+    {
+      "file": "receipt_02.png",
+      "vendor": "Blue Harbor Stationers",
+      "date": "2026-11-21",
+      "currency": "USD",
+      "items": [
+        {"description": "Notebook A5 x2", "amount": "12.50"},
+        {"description": "Gel pen 4-pack", "amount": "7.80"},
+        {"description": "Sticky notes", "amount": "3.15"}
+      ],
+      "tax": "1.41",
+      "total": "24.86"
+    },
+    {
+      "file": "receipt_03.png",
+      "vendor": "Lumen Print Shop",
+      "date": "2026-11-25",
+      "currency": "USD",
+      "items": [
+        {"description": "Poster print 18x24", "amount": "14.00"},
+        {"description": "Lamination", "amount": "3.00"},
+        {"description": "Loyalty discount", "amount": "-2.00"}
+      ],
+      "tax": "1.20",
+      "total": "16.20"
+    },
+    {
+      "file": "receipt_04.png",
+      "vendor": "Maple & Oak Bakery",
+      "date": "2026-12-02",
+      "currency": "USD",
+      "items": [
+        {"description": "Sourdough loaf", "amount": "6.50"},
+        {"description": "Croissant x2", "amount": "6.50"},
+        {"description": "Fig jam jar", "amount": "5.40"}
+      ],
+      "tax": "0.00",
+      "total": "18.40"
+    },
+    {
+      "file": "receipt_05.png",
+      "vendor": "Northfield Hardware",
+      "date": "2026-12-09",
+      "currency": "USD",
+      "items": [
+        {"description": "Wood screws 1 lb", "amount": "8.99"},
+        {"description": "Drill bit set", "amount": "15.49"},
+        {"description": "Painter's tape x2", "amount": "8.50"}
+      ],
+      "tax": "2.72",
+      "total": "35.70"
+    },
+    {
+      "file": "receipt_06.png",
+      "vendor": "Tidewater Deli",
+      "date": "2026-12-14",
+      "currency": "USD",
+      "items": [
+        {"description": "Turkey club", "amount": "11.25"},
+        {"description": "Iced tea", "amount": "2.75"},
+        {"description": "Chips", "amount": "1.95"}
+      ],
+      "tax": "1.24",
+      "total": "17.19"
+    }
+  ]
+}

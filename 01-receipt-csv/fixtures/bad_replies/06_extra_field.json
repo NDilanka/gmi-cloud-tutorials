@@ -1,0 +1,22 @@
+{
+  "vendor": "Tidewater Deli",
+  "date": "2026-12-14",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Turkey club",
+      "amount": 11.25
+    },
+    {
+      "description": "Iced tea",
+      "amount": 2.75
+    },
+    {
+      "description": "Chips",
+      "amount": 1.95
+    }
+  ],
+  "tax": 1.24,
+  "total": 17.19,
+  "notes": "paid in cash"
+}

@@ -1,0 +1,21 @@
+{
+  "vendor": "Maple & Oak Bakery",
+  "date": "12/02/2026",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Sourdough loaf",
+      "amount": 6.5
+    },
+    {
+      "description": "Croissant x2",
+      "amount": 6.5
+    },
+    {
+      "description": "Fig jam jar",
+      "amount": 5.4
+    }
+  ],
+  "tax": 0.0,
+  "total": 18.4
+}

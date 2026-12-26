@@ -1,0 +1,21 @@
+{
+  "vendor": "Kestrel Coffee Co.",
+  "date": "2026-11-18",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Latte",
+      "amount": 4.75
+    },
+    {
+      "description": "Blueberry scone",
+      "amount": 3.5
+    },
+    {
+      "description": "Oat milk upcharge",
+      "amount": 0.75
+    }
+  ],
+  "tax": 0.72,
+  "total": 9.72
+}

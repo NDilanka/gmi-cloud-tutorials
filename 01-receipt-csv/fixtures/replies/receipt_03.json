@@ -1,0 +1,21 @@
+{
+  "vendor": "Lumen Print Shop",
+  "date": "2026-11-25",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Poster print 18x24",
+      "amount": 14.0
+    },
+    {
+      "description": "Lamination",
+      "amount": 3.0
+    },
+    {
+      "description": "Loyalty discount",
+      "amount": -2.0
+    }
+  ],
+  "tax": 1.2,
+  "total": 16.2
+}

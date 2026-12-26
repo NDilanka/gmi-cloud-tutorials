@@ -1,0 +1,22 @@
+# GMI Cloud tutorials
+
+Sponsored by GMI Cloud.
+
+Small, runnable examples from the December tutorial series. Each folder has its own README, a sample, and checks that run offline, with no paid model call.
+
+## Examples
+
+- [01 Receipt CSV](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/01-receipt-csv): turns receipt images into CSV rows, and rejects any reply that fails the total check.
+- [02 Creator Portfolio](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/02-creator-portfolio): builds and checks a one-file portfolio page from five project lines.
+
+More examples are added here as each one is tested.
+
+## What is in here
+
+- Invented and synthetic data only. No account data, keys, usage records or raw logs.
+- Every example runs offline. Model runs from the series are historical. They are not reproduced here.
+- Tested on Windows 11 with PowerShell 7 and Python 3.14.
+
+## License
+
+Original code and synthetic fixtures are MIT licensed. See [LICENSE](LICENSE).
