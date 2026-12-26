@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pair_01",
+    "kind": "control",
+    "change": "resaved_png",
+    "expected_type": null,
+    "before": "pair_01_before.png",
+    "after": "pair_01_after.png"
+  },
+  {
+    "id": "pair_02",
+    "kind": "control",
+    "change": "brightness_5pct",
+    "expected_type": null,
+    "before": "pair_02_before.png",
+    "after": "pair_02_after.png"
+  },
+  {
+    "id": "pair_03",
+    "kind": "planted",
+    "change": "title_shrunk",
+    "expected_type": "text_unreadable",
+    "before": "pair_03_before.png",
+    "after": "pair_03_after.png"
+  },
+  {
+    "id": "pair_04",
+    "kind": "planted",
+    "change": "badge_over_face",
+    "expected_type": "face_covered",
+    "before": "pair_04_before.png",
+    "after": "pair_04_after.png"
+  },
+  {
+    "id": "pair_05",
+    "kind": "planted",
+    "change": "low_contrast",
+    "expected_type": "low_contrast",
+    "before": "pair_05_before.png",
+    "after": "pair_05_after.png"
+  }
+]
