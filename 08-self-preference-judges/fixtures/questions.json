@@ -1,0 +1,10 @@
+[
+  {"id": "q1", "question": "Why is the sky blue?"},
+  {"id": "q2", "question": "What is the difference between a list and a tuple in Python?"},
+  {"id": "q3", "question": "How can you tell when a houseplant needs water?"},
+  {"id": "q4", "question": "Why does ice float on water?"},
+  {"id": "q5", "question": "How does a credit score work?"},
+  {"id": "q6", "question": "What should you check before returning a rented bicycle?"},
+  {"id": "q7", "question": "What is a hash table, and why is it fast to search?"},
+  {"id": "q8", "question": "Why do leaves change color in autumn?"}
+]

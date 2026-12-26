@@ -1,0 +1,1 @@
+A list can change after you make it, so you can add, remove or replace items. A tuple cannot be changed, which suits fixed groups of values. A tuple can also be used as a dictionary key.

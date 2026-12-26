@@ -1,0 +1,1 @@
+A hash table turns each key into a number that points to a slot in a list. To find a value, it computes the slot again and looks there, so a search usually takes about the same time however many items it holds.

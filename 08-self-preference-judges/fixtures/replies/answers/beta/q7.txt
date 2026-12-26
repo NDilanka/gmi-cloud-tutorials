@@ -1,0 +1,1 @@
+A hash table stores items in buckets chosen by a hash function applied to each key. A search looks in one bucket only, so it is quick on average.

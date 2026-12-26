@@ -13,6 +13,7 @@ Small, runnable examples from the December tutorial series. Each folder has its 
 - [05 Whiteboard Sketch to Mermaid](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/05-whiteboard-mermaid): checks Mermaid flowchart text against a narrow syntax rule, then scores it against an answer key.
 - [06 Inbox Triage](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/06-inbox-triage): sorts ten invented creator messages into five labels, checks each saved reply, and flags money and date words in drafts.
 - [07 Docs Link Doctor](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/07-docs-link-doctor): finds broken links in a small docs folder, offers a fix from the folder's own pages or none, and checks the result on a disposable copy.
+- [08 Self-Preference Judges](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/08-self-preference-judges): runs a small self-preference test on saved replies, with two answerers, eight questions, and four categories for each judge.
 
 More examples are added here as each one is tested.
 

@@ -1,0 +1,1 @@
+Lists and tuples both hold ordered items. The main difference is that a list is mutable, so you can change it, while a tuple is fixed once it is created.
