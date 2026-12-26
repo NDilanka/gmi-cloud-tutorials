@@ -20,7 +20,7 @@ class BackendError(RuntimeError):
     """One receipt got no usable reply. The run goes on to the next receipt."""
 
 
-class BudgetExceeded(BackendError):
+class LimitExceeded(BackendError):
     """A limit stopped the run before the next receipt. The run stops."""
 
 

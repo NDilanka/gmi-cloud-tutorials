@@ -1,10 +1,10 @@
-"""Pipeline checks: the demo replies, the bad replies, and what happens on backend errors or budget stops."""
+"""Pipeline checks: the demo replies, the bad replies, and what happens on backend errors or limit stops."""
 
 import tempfile
 import unittest
 from pathlib import Path
 
-from receipt_csv.backends import BackendError, BudgetExceeded, ReplayBackend
+from receipt_csv.backends import BackendError, LimitExceeded, ReplayBackend
 from receipt_csv.csvsafe import read_rows
 from receipt_csv.evaluate import evaluate
 from receipt_csv.pipeline import IMAGE_SUFFIXES, RunLog, image_sources, process_text, run_batch
@@ -83,18 +83,18 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(outcomes[1].code, "backend_error")
         self.assertIn("SUMMARY accepted=2 rejected=1 not_run=0 csv_rows=2", log_path.read_text(encoding="utf-8"))
 
-    def test_budget_stop_leaves_later_receipts_unsent(self):
+    def test_limit_stop_leaves_later_receipts_unsent(self):
         sent = []
 
-        def over_budget():
-            raise BudgetExceeded("call limit of 1 reached")
+        def over_limit():
+            raise LimitExceeded("call limit of 1 reached")
 
         def later():
             sent.append("receipt_03.png")
             return GOOD_TEXT
 
-        sources = [("receipt_01.png", lambda: GOOD_TEXT), ("receipt_02.png", over_budget), ("receipt_03.png", later)]
-        summary, outcomes = run_batch("test-budget", sources, self.tmp / "b.csv", RunLog(None, echo=False))
+        sources = [("receipt_01.png", lambda: GOOD_TEXT), ("receipt_02.png", over_limit), ("receipt_03.png", later)]
+        summary, outcomes = run_batch("test-limit", sources, self.tmp / "b.csv", RunLog(None, echo=False))
         self.assertEqual(sent, [])
         self.assertEqual([o.status for o in outcomes], ["accepted", "not_run", "not_run"])
         self.assertEqual(summary["csv_rows"], 1)

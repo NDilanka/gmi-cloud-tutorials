@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Callable, Sequence
 
-from .backends import BackendError, BudgetExceeded, HaltRun, SkipReceipt
+from .backends import BackendError, LimitExceeded, HaltRun, SkipReceipt
 from .csvsafe import row_for, write_csv
 from .validate import Receipt, ReceiptError, check_reply
 
@@ -66,9 +66,9 @@ def run_batch(label: str, sources: Sequence[Source], out_csv: Path, log: RunLog,
         else:
             try:
                 outcome = process_text(name, fetch())
-            except BudgetExceeded as exc:
+            except LimitExceeded as exc:
                 stop_reason = str(exc)
-                outcome = Outcome(name, "not_run", "budget", stop_reason)
+                outcome = Outcome(name, "not_run", "limit", stop_reason)
             except HaltRun as exc:
                 stop_reason = str(exc)
                 outcome = Outcome(name, "rejected", "halted", stop_reason)
