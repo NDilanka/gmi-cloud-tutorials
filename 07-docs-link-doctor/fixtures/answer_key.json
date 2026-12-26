@@ -1,0 +1,8 @@
+{
+  "guides/quickstart.md::../confg.md": "config.md",
+  "guides/quickstart.md::install-linux.md": "guides/installing-linux.md",
+  "guides/quickstart.md::../api/keys.md": "api/api-keys.md",
+  "config.md::api/webhooks.md": "none",
+  "api/reference.md::auth.md": "api/authentication.md",
+  "api/reference.md::rate-limts.md": "api/rate-limits.md"
+}

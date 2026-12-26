@@ -12,6 +12,7 @@ Small, runnable examples from the December tutorial series. Each folder has its 
 - [04 Doodle Pixel Loop](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/04-doodle-pixel-loop): turns one drawn doodle into a two-frame pixel loop, then corrects the legs locally from a checked reply.
 - [05 Whiteboard Sketch to Mermaid](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/05-whiteboard-mermaid): checks Mermaid flowchart text against a narrow syntax rule, then scores it against an answer key.
 - [06 Inbox Triage](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/06-inbox-triage): sorts ten invented creator messages into five labels, checks each saved reply, and flags money and date words in drafts.
+- [07 Docs Link Doctor](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/07-docs-link-doctor): finds broken links in a small docs folder, offers a fix from the folder's own pages or none, and checks the result on a disposable copy.
 
 More examples are added here as each one is tested.
 

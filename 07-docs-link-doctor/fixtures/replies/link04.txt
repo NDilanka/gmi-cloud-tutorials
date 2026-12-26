@@ -1,0 +1,1 @@
+{"pick": "config.md", "reason": "The quickstart asks for the configuration guide, and that page is config.md."}

@@ -1,0 +1,1 @@
+{"pick": "api/rate-limits.md", "reason": "The reference page lists rate limits, and this file covers them."}

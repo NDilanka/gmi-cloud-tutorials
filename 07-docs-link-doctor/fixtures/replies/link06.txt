@@ -1,0 +1,1 @@
+{"pick": "guides/installing-linux.md", "reason": "The quickstart asks for the Linux install steps, and that page is installing-linux.md."}
