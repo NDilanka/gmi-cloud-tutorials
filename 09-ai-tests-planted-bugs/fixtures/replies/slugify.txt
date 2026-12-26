@@ -1,0 +1,10 @@
+{"cases": [
+  {"args": ["Hello, World!"], "expected": "hello-world"},
+  {"args": ["  --A__b--  "], "expected": "a-b"},
+  {"args": ["!!!"], "expected": ""},
+  {"args": ["Python 3.12"], "expected": "python-3-12"},
+  {"args": ["Café au lait"], "expected": "caf-au-lait"},
+  {"args": ["a  b"], "expected": "a-b"},
+  {"args": ["ABC_def"], "expected": "abc-def"},
+  {"args": ["-x-"], "expected": "x"}
+]}

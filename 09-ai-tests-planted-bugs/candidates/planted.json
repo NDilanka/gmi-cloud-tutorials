@@ -1,0 +1,17 @@
+{
+  "slugify": {
+    "m1": {"bug": "keeps hyphens at the start and end", "line": "return slug"},
+    "m2": {"bug": "replaces each separator character with a hyphen instead of each run", "line": "slug = re.sub(r\"[^a-z0-9]\", \"-\", lowered)"},
+    "m3": {"bug": "treats underscore as a word character, so it is not a separator", "line": "slug = re.sub(r\"[^a-z0-9_]+\", \"-\", lowered)"}
+  },
+  "merge_intervals": {
+    "m1": {"bug": "touching intervals are not merged", "line": "if merged and start < merged[-1][1]:"},
+    "m2": {"bug": "an interval inside another shortens the merged one", "line": "merged[-1][1] = end"},
+    "m3": {"bug": "intervals are merged in input order, without sorting first", "line": "for start, end in intervals:"}
+  },
+  "roman_numerals": {
+    "m1": {"bug": "zero is accepted instead of raising ValueError", "line": "if not 0 <= number <= 3999:"},
+    "m2": {"bug": "subtractive pairs IV, IX, XL, XC, CD and CM are missing from the table", "line": "_TABLE without the subtractive pairs"},
+    "m3": {"bug": "4000 is accepted instead of raising ValueError", "line": "if not 1 <= number <= 4000:"}
+  }
+}

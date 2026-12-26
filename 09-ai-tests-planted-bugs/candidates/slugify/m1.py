@@ -1,0 +1,11 @@
+"""Planted bug 1: hyphens at the start and end are kept."""
+
+import re
+
+_UPPER_TO_LOWER = {code: code + 32 for code in range(ord("A"), ord("Z") + 1)}
+
+
+def slugify(text: str) -> str:
+    lowered = text.translate(_UPPER_TO_LOWER)
+    slug = re.sub(r"[^a-z0-9]+", "-", lowered)
+    return slug  # planted bug

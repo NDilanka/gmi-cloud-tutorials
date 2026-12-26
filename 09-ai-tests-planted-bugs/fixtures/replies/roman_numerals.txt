@@ -1,0 +1,10 @@
+{"cases": [
+  {"args": [1], "expected": "I"},
+  {"args": [4], "expected": "IV"},
+  {"args": [40], "expected": "XL"},
+  {"args": [1994], "expected": "MCMXCIV"},
+  {"args": [3999], "expected": "MMMCMXCIX"},
+  {"args": [0], "expected": {"raises": "ValueError"}},
+  {"args": [4000], "expected": {"raises": "ValueError"}},
+  {"args": [-1], "expected": {"raises": "ValueError"}}
+]}
