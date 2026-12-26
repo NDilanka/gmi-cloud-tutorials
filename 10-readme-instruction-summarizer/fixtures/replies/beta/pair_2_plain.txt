@@ -1,0 +1,1 @@
+Brindle Garden Journal keeps dated garden entries in one plain text file. A weekly list shows the beds and the notes.

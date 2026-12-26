@@ -1,0 +1,1 @@
+Cinder Ledge Recipe Index stores each recipe with its ingredients and serving count. A search command finds recipes by ingredient.

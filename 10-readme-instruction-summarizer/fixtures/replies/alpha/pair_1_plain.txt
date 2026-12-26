@@ -1,0 +1,1 @@
+Tallow Creek Books is a made-up bookkeeping sample for a tutorial. It reads invoice rows from a CSV file and prints a total for each month.

@@ -1,0 +1,1 @@
+Brindle Garden Journal is a made-up garden diary with dated entries about beds, watering and harvest. It prints a weekly list from one plain text file.

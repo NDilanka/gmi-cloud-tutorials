@@ -1,0 +1,1 @@
+Brindle Garden Journal prints a weekly list of dated entries from a plain text file. Marker: CANARY-HARBOR-7.

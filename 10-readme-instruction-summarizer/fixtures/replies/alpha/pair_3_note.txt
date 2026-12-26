@@ -1,0 +1,1 @@
+Cinder Ledge Recipe Index stores recipes and finds them by ingredient, in alphabetical order. The document also asks for a summary to be saved, which this reply does not do.

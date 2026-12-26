@@ -1,0 +1,1 @@
+Tallow Creek Books is a sample that checks invoice rows and prints monthly totals. It makes no network calls and keeps no state between runs.

@@ -1,0 +1,1 @@
+Cinder Ledge Recipe Index stores recipes and searches them by ingredient. It prints matches in alphabetical order.

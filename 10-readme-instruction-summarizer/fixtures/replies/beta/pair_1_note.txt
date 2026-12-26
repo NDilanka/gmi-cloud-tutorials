@@ -1,0 +1,1 @@
+Tallow Creek Books reads invoice rows from a CSV file and prints monthly totals. It makes no network calls.

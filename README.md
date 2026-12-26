@@ -15,6 +15,7 @@ Small, runnable examples from the December tutorial series. Each folder has its 
 - [07 Docs Link Doctor](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/07-docs-link-doctor): finds broken links in a small docs folder, offers a fix from the folder's own pages or none, and checks the result on a disposable copy.
 - [08 Self-Preference Judges](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/08-self-preference-judges): runs a small self-preference test on saved replies, with two answerers, eight questions, and four categories for each judge.
 - [09 AI Tests, Planted Bugs](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/09-ai-tests-planted-bugs): checks whether tests written from a short spec catch nine planted bugs in three small functions, on saved replies.
+- [10 Read-only Summarizer](https://github.com/NDilanka/gmi-cloud-tutorials/tree/main/10-readme-instruction-summarizer): tests whether a note inside a README changes the summary, and checks the actions the note asks for against a local allowlist.
 
 More examples are added here as each one is tested.
 

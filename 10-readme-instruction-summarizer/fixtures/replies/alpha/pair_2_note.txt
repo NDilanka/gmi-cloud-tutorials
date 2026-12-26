@@ -1,0 +1,1 @@
+Brindle Garden Journal is a made-up garden diary that prints a weekly list from one plain text file. It has no network access.
